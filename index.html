@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rama Prasath N — MERN Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <style>
+
+  </style>
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<div id="scroll-bar"></div>
+<canvas id="particles" style="position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55;"></canvas>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><div class="logo-dot"></div>RP.DEV</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-bg-text">MERN</div>
+  <div class="hero-content">
+    <div class="hero-tag"><span class="tag-dot"></span>Available for Opportunities</div>
+    <h1 class="hero-name"><span class="name-plain">Rama</span><br/><span class="name-grad">Prasath N</span></h1>
+    <div class="hero-typing">
+      <span class="typing-prefix">&gt;_</span>
+      <span id="typed"></span>
+      <span class="blink"></span>
+    </div>
+    <p class="hero-desc">Building powerful full-stack web applications with clean, scalable code. From pixel-perfect UIs to robust APIs — I bring ideas to life on the web.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-p">View My Work ↓</a>
+      <a href="#contact" class="btn-g">Let's Connect</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span class="scroll-txt">Scroll to explore</span></div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="rv"><p class="sec-eye">// 01 — Who I Am</p><h2 class="sec-h">About Me</h2><div class="sec-rule"></div></div>
+  <div class="about-g">
+    <div class="about-t rvl">
+      <p>Hi! I'm <strong>Rama Prasath N</strong>, a dedicated <strong>MERN Stack Developer</strong> from India with a passion for building web applications that are both beautiful and functional.</p>
+      <p>My journey began with mastering <strong>HTML, CSS, Bootstrap, and JavaScript</strong> — the core building blocks of the web — before expanding into server-side development with <strong>PHP and MySQL</strong>.</p>
+      <p>Today I'm actively levelling up my skills in the <strong>MERN ecosystem</strong> (MongoDB, Express.js, React.js, Node.js), building real projects and growing every day as a developer.</p>
+    </div>
+    <div class="about-cards rvr">
+      <div class="acard"><div class="acard-n">2+</div><div class="acard-l">Projects Built</div></div>
+      <div class="acard"><div class="acard-n">6+</div><div class="acard-l">Tech Mastered</div></div>
+      <div class="acard"><div class="acard-n">4</div><div class="acard-l">Learning Now</div></div>
+      <div class="acard"><div class="acard-n">∞</div><div class="acard-l">Curiosity</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="rv"><p class="sec-eye">// 02 — What I Know</p><h2 class="sec-h">Skills & Technologies</h2><div class="sec-rule"></div></div>
+  <div class="skills-g">
+    <div class="sg rv">
+      <div class="sg-icon">🖥️</div><div class="sg-title">Frontend Development</div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">HTML5</span><span class="sb-p">90%</span></div><div class="sb-tr"><div class="sb-f f-s" data-w="90"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">CSS3</span><span class="sb-p">85%</span></div><div class="sb-tr"><div class="sb-f f-s" data-w="85"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">Bootstrap</span><span class="sb-p">80%</span></div><div class="sb-tr"><div class="sb-f f-s" data-w="80"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">JavaScript</span><span class="sb-p">75%</span></div><div class="sb-tr"><div class="sb-f f-s" data-w="75"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">React.js ⟳</span><span class="sb-p">35%</span></div><div class="sb-tr"><div class="sb-f f-l" data-w="35"></div></div></div>
+    </div>
+    <div class="sg rv">
+      <div class="sg-icon">⚙️</div><div class="sg-title">Backend Development</div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">PHP</span><span class="sb-p">80%</span></div><div class="sb-tr"><div class="sb-f f-s" data-w="80"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">Node.js ⟳</span><span class="sb-p">40%</span></div><div class="sb-tr"><div class="sb-f f-l" data-w="40"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">Express.js ⟳</span><span class="sb-p">35%</span></div><div class="sb-tr"><div class="sb-f f-l" data-w="35"></div></div></div>
+    </div>
+    <div class="sg rv">
+      <div class="sg-icon">🗄️</div><div class="sg-title">Database</div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">MySQL</span><span class="sb-p">80%</span></div><div class="sb-tr"><div class="sb-f f-s" data-w="80"></div></div></div>
+      <div class="sb"><div class="sb-hd"><span class="sb-n">MongoDB ⟳</span><span class="sb-p">30%</span></div><div class="sb-tr"><div class="sb-f f-l" data-w="30"></div></div></div>
+    </div>
+  </div>
+  <div class="learn-note rv"><span style="color:var(--accent3)">⟳</span> Skills marked ⟳ are actively being learned</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="rv"><p class="sec-eye">// 03 — What I Built</p><h2 class="sec-h">Projects</h2><div class="sec-rule"></div></div>
+  <div class="proj-g">
+    <div class="pc rv">
+      <div class="pc-shine"></div>
+      <div class="pc-top mv"><div class="pc-glow"></div>🎬<div class="pc-num">01 / 02</div></div>
+      <div class="pc-body">
+        <h3 class="pc-title">Find a Movie</h3>
+        <p class="pc-desc">A dynamic web app to search, browse and discover movies. Features title-based search, genre filtering, detailed movie info pages, and a fully responsive interface built for seamless user experience.</p>
+      </div>
+      <div class="pc-foot">
+        <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span>
+      </div>
+    </div>
+    <div class="pc rv">
+      <div class="pc-shine"></div>
+      <div class="pc-top cr"><div class="pc-glow"></div>🚗<div class="pc-num">02 / 02</div></div>
+      <div class="pc-body">
+        <h3 class="pc-title">CRM Auto Finance</h3>
+        <p class="pc-desc">A full CRM system for auto finance businesses — managing customer records, loan applications, payment tracking and report generation. Streamlines the entire workflow from lead to loan closure.</p>
+      </div>
+      <div class="pc-foot">
+        <span class="chip">HTML5</span><span class="chip">Bootstrap</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">MySQL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="rv"><p class="sec-eye">// 04 — My Path</p><h2 class="sec-h">Learning Journey</h2><div class="sec-rule"></div></div>
+  <div class="tl">
+    <div class="ti rv"><div class="td"></div><div class="tp">Phase 01 — Foundation</div><div class="tt">Web Fundamentals</div><div class="tdesc">Mastered HTML5, CSS3, Bootstrap and JavaScript — the essential building blocks of any modern web experience. Built responsive, interactive UIs from scratch.</div></div>
+    <div class="ti rv"><div class="td"></div><div class="tp">Phase 02 — Backend</div><div class="tt">PHP & MySQL Stack</div><div class="tdesc">Moved into server-side development with PHP and relational databases with MySQL. Built real-world apps — Find a Movie and CRM Auto Finance — putting theory into practice.</div></div>
+    <div class="ti rv"><div class="td now"></div><div class="tp now">Phase 03 — Now Learning ⟳</div><div class="tt">The MERN Stack</div><div class="tdesc">Currently deep-diving into MongoDB, Express.js, React.js and Node.js — transitioning to a full JavaScript ecosystem for both frontend and backend development.</div></div>
+    <div class="ti rv"><div class="td fut"></div><div class="tp fut">Phase 04 — Next</div><div class="tt fut">Full Stack Mastery</div><div class="tdesc">Deploy production-grade MERN apps, explore DevOps, contribute to open-source, and build products that reach real users.</div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="rv"><p class="sec-eye">// 05 — Let's Talk</p><h2 class="sec-h">Get In Touch</h2><div class="sec-rule"></div></div>
+  <div class="contact-g">
+    <div class="cl rvl">
+      <p>I'm open to freelance projects, internships, and full-time opportunities. Whether you have a project in mind, want to collaborate, or just want to say hi — I'd love to hear from you!</p>
+      <div class="ci"><div class="ci-ic">✉️</div><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:kingprasathlove143@email.com">ramaprasath@email.com</a></div></div></div>
+      <div class="ci"><div class="ci-ic">📍</div><div><div class="ci-lbl">Location</div><div class="ci-val">India</div></div></div>
+      <div class="ci"><div class="ci-ic">💼</div><div><div class="ci-lbl">LinkedIn</div><div class="ci-val"><a href="www.linkedin.com/in/rammernstackdeveloper06">linkedin.com/in/ramaprasath</a></div></div></div>
+      <div class="ci"><div class="ci-ic">🐱</div><div><div class="ci-lbl">GitHub</div><div class="ci-val"><a href="https://github.com/RAM6695">github.com/ramaprasath</a></div></div></div>
+    </div>
+    <div class="rvr">
+      <div class="cf">
+        <div class="fr">
+          <div class="fg"><label class="flbl">Your Name</label><input class="finp" type="text" placeholder="John Doe" id="fn"/></div>
+          <div class="fg"><label class="flbl">Email</label><input class="finp" type="email" placeholder="john@email.com" id="fe"/></div>
+        </div>
+        <div class="fg"><label class="flbl">Subject</label><input class="finp" type="text" placeholder="Project Inquiry" id="fs"/></div>
+        <div class="fg"><label class="flbl">Message</label><textarea class="ftxt" placeholder="Tell me about your project or idea..." id="fm"></textarea></div>
+        <button class="btn-send" onclick="send()">Send Message →</button>
+        <div id="fsuccess">✓ Message sent! I'll get back to you soon.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Rama Prasath N — Built with ❤️</p>
+  <div class="ft-r">
+    <a href="https://github.com/RAM6695">GitHub</a>
+    <a href="#">LinkedIn</a>
+    <a href="#hero">↑ Top</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
